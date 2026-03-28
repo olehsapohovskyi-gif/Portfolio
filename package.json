@@ -1,0 +1,19 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "A modern personal portfolio website showcasing my projects, skills, and experience in web development.",
+  "author": "Your Name",
+  "license": "ISC",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "postcss": "^8.5.8",
+    "postcss-pxtorem": "^6.1.0",
+    "sass": "^1.98.0",
+    "vite": "^8.0.3",
+    "vite-plugin-imagemin": "^0.6.1"
+  }
+}

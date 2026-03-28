@@ -1,0 +1,25 @@
+@use "./libs/modern-normalize.min.css";
+
+@use "./base/mixins.scss";
+@use "./base/variables.scss";
+
+// reset
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6,
+p {
+  margin: 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
