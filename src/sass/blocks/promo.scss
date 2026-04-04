@@ -1,0 +1,52 @@
+@use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss";
+
+.promo {
+  min-height: 100vh;
+  position: relative;
+  background: url('../../img/bg.jpg') no-repeat center / cover;
+  padding-top: 205px;
+
+  &__wrapper {
+    display: flex;
+  }
+
+  &__photo {
+    img {
+      width: 100%;
+      box-shadow: 0 8px 6px 0 rgba(0, 0, 0, 0.15);
+      animation: photo 1s ease-out ;
+    }
+  }
+
+  &__subtitle {
+    margin-bottom: 10px;
+    @include mixins.circle;
+    position: relative;
+    padding-left: 10px;
+    z-index: 2;
+
+  }
+
+  &__title {
+    width: 535px;
+    margin-bottom: 25px;
+  }
+
+  &__btns {
+    display: flex;
+    flex-direction: row;
+    width: 250px;
+    justify-content: space-between;
+    align-items: center;
+
+  }
+
+  &__link {
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    font-weight: 700;
+    
+  }
+}

@@ -2,24 +2,17 @@
 
 @use "./base/mixins.scss";
 @use "./base/variables.scss";
+@use "./blocks/btn.scss";
 
-// reset
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
+@use "./base/basic.scss";
+@use "./blocks/titles.scss";
+@use "./base/animations.scss";
 
-body {
-  font-family: 'Poppins', sans-serif;
-}
-
-h1, h2, h3, h4, h5, h6,
-p {
-  margin: 0;
-}
-
-ul {
-  list-style: none;
-  padding: 0;
-}
+@use "./blocks/promo.scss";
+@use "./blocks/sidepanel.scss";
+@use "./blocks/hamburger.scss";
+@use "./blocks/about.scss";
+@use "./blocks/resume.scss";
+@use "./blocks/stack.scss";
+@use "./blocks/example.scss";
+@use "./blocks/contacts.scss";

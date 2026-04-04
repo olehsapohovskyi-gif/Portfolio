@@ -1,0 +1,26 @@
+.sidepanel {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    height: 340px;
+    z-index: 3;
+    top: 230px;
+    left: 50px;
+    &__divider {
+        content: '';
+        width: 2px;
+        height: 70px;
+        background-color: #000;
+    }
+    &__text {
+        height: 150px;
+        width: 25px;
+        span {
+            display: block;
+            width: 150px;
+            transform: rotate(-90deg) translate(-30%,-340%);
+        }
+    }
+}

@@ -1,0 +1,16 @@
+@use './variables.scss' as *;
+
+@mixin circle {
+    &::before {
+        content: '';
+        position: absolute;
+        width: 36px;
+        height: 36px;
+        border-radius: 100%;
+        background-color: $main-color;
+        z-index: -1;
+        top: -25%;
+        left: 0;
+        animation: pulse 2s infinite;
+    }
+}

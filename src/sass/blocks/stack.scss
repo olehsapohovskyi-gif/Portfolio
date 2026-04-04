@@ -1,0 +1,109 @@
+@use "../base/mixins.scss";
+@use "../base/variables.scss" as *;
+
+.stack {
+    padding-top: 120px;
+
+    &__title {
+        text-align: center;
+        position: relative;
+        padding-bottom: 6px;
+        @include mixins.circle;
+
+        &:before {
+            left: 48.5%;
+        }
+    }
+
+    &__subtitle {
+        text-align: center;
+    }
+
+    &__content {
+        padding: 60px 10px 0 10px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 13px;
+        padding-bottom: 120px;
+
+    }
+
+    &__item {
+        border: 1px solid #000;
+        width: 270px;
+        padding: 30px 30px 25px 30px;
+        box-shadow: 0 8px 6px 0 rgba(0, 0, 0, 0.15);
+        transition: 0.3s;
+
+        &:hover {
+            transform: scale(1.03);
+            box-shadow: none;
+        }
+
+        &-skills {
+            font-weight: 700;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+
+        &-descr {
+            font-weight: 500;
+            font-size: 12px;
+            margin-top: 15px;
+        }
+    }
+
+    &__statistics {
+        display: flex;
+        flex-wrap: wrap;
+        row-gap: 30px;
+        column-gap: 45px;
+        padding-bottom: 120px;
+    }
+
+    &__unit {
+        width: 350px;
+
+        &-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 27px;
+        }
+
+        &-skills {
+            font-weight: 700;
+            font-size: 14px;
+            @include mixins.circle;
+            position: relative;
+
+            &:before {
+                position: absolute;
+                top: -10px;
+                left: -6px;
+            }
+        }
+
+        &-parcent {
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        &-rows {
+            height: 14px;
+            background: #e8e4de;
+            width: 100%;
+            position: relative;
+
+            span {
+                background: $main-color;
+                height: 14px;
+                position: absolute;
+                top: 0;
+                left: 0;
+                transition: width 4s ease;
+            }
+        }
+    }
+}
